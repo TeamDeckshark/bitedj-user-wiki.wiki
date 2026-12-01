@@ -39,7 +39,6 @@ Welcome! This guide explains how to use **BiteDJ**, the software that runs on yo
 | --- | --- |
 | [[Settings]] | Every option on the General, Library, Device, Audio and System pages |
 | [[Using Your Controller]] | Supported controllers and their BiteDJ-specific features |
-| [[Updating the Firmware]] | Installing a new version from a USB stick |
 
 ## Help
 

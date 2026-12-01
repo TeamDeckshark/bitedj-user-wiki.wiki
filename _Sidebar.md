@@ -21,7 +21,6 @@
 **Setting up**
 - [[Settings]]
 - [[Using Your Controller]]
-- [[Updating the Firmware]]
 
 **Help**
 - [[Troubleshooting and FAQ]]

@@ -20,8 +20,6 @@
 
 **EQ / Isolator:** knobs that turn bass, mids and treble up or down. In **ISO** mode, turning a knob fully down removes that range completely. See [[Levels and EQ]].
 
-**Firmware:** the software installed on your unit, including BiteDJ. See [[Updating the Firmware]].
-
 **Gated / ungated:** whether a hot cue plays only while you hold it (gated), or keeps playing after you let go (ungated).
 
 **Harmonic mixing:** mixing tracks in compatible keys so they sound good together. BiteDJ can highlight compatible tracks in green.

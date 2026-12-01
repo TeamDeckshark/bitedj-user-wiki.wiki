@@ -56,5 +56,7 @@ Welcome! This guide explains how to use **BiteDJ**, the software that runs on yo
 
 ## Community and support
 
+- [Deckshark DJ website](https://www.decksharkdj.com): the Deckshark home page
+- [BiteDJ on GitHub](https://github.com/TeamDeckshark/bitedj): BiteDJ's source code, releases and issue tracker
 - [Deckshark blog](https://www.deckshark.us/blogs/news): news and release announcements
 - [Deckshark Discord](https://discord.com/invite/WJw6vdZKwQ): ask questions and meet other Deckshark DJs

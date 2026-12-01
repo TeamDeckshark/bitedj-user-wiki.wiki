@@ -40,7 +40,14 @@ Messages you may see include:
 
 ### "Move control to sync" (soft takeover)
 
-Sometimes a knob or fader on your controller isn't in the same position as the setting in BiteDJ. This happens after switching decks in [[Four Decks]] mode, or when a fader was moved while BiteDJ was starting. BiteDJ then **ignores** that control until you move it back to where the setting is, so the sound doesn't jump. A strip over the top bar shows an **arrow** pointing the way to move the control. Once you pass the right position, the control works normally again.
+Sometimes a knob or fader on your controller isn't in the same position as the setting in BiteDJ. This happens after switching decks in [[Four Decks]] mode, or when a fader was moved while BiteDJ was starting. BiteDJ then **ignores** that control until you move it back to where the setting is, so the sound doesn't jump. While you move it, a strip over the top bar shows you how far off it is:
+
+![The soft takeover strip over the top bar](images/soft-takeover.png)
+
+1. **MOVE CONTROL TO SYNC.** The last control you moved is being ignored.
+2. **Arrow.** Shows which side of the setting your control is on, and grows longer the further away it is. **Right** means the control is too high (fader too far up, knob turned too far right): move it **down or left**. **Left** means it's too low: move it **up or right**.
+
+Once you pass the right position, the strip disappears and the control works normally again. The strip also goes away on its own a moment after you stop moving the control.
 
 ## Touch gestures
 

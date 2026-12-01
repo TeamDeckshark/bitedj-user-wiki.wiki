@@ -34,7 +34,7 @@ Check the USB cable (use the one that came with the controller) and tap **RESCAN
 BiteDJ reconnects it automatically. Watch for "reconnecting..." in the top bar. If nothing happens, unplug and replug it.
 
 **A knob or fader does nothing.**
-That's probably soft takeover. Look for the arrow in the top bar and move the control the way it points until it catches the on-screen setting. See [[Using Your Controller]].
+That's probably soft takeover. Look for the arrow in the top bar and move the control the **opposite** way to the arrow until it catches the on-screen setting. See [[Getting Around the Screen]].
 
 **Pressing LOAD doesn't load the track.**
 - The deck may be playing, and **LOAD GATE** is set to WARN (tap **LOAD** in the message) or BLOCK. See [[Settings]].

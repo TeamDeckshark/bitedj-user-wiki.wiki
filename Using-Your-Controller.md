@@ -58,7 +58,7 @@ These controllers get some features made specially for BiteDJ:
 
 ### Soft takeover
 
-The trim, EQ, filter and channel faders (and, on the FLX4, the crossfader) use **soft takeover**. If a knob or fader is in a different position from BiteDJ's setting, for example after switching to deck 3, it does nothing until you move it to the setting's position. A strip with an arrow in the top bar shows which way to move it. This stops sudden jumps in volume.
+The trim, EQ, filter and channel faders (and, on the FLX4, the crossfader) use **soft takeover**. If a knob or fader is in a different position from BiteDJ's setting, for example after switching to deck 3, it does nothing until you move it to the setting's position. A strip with an arrow in the top bar shows which side of the setting it's on: move the control **against** the arrow. See [[Getting Around the Screen]]. This stops sudden jumps in volume.
 
 > **DDJ-400:** the HEADPHONES MIXING knob isn't used by BiteDJ, because the controller already blends cue and master itself.
 

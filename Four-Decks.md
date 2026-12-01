@@ -31,7 +31,7 @@ Tap a deck button to move that side of the controller to the next free deck. The
 1. The left button now shows **3** in deck 3's colour (teal). Deck 4 is magenta.
 2. The deck strips, the pad drawer, and the KEY and GRID pages follow the controller, so the left strip now shows deck 3.
 
-Your controller's buttons, pads, lights, jog wheel and knobs now work deck 3. Faders and knobs use **soft takeover**: after a switch, a control does nothing until you move it to where that deck's setting is, so the volume doesn't jump. An arrow in the top bar shows which way to move it. See [[Getting Around the Screen]].
+Your controller's buttons, pads, lights, jog wheel and knobs now work deck 3. Faders and knobs use **soft takeover**: after a switch, a control does nothing until you move it to where that deck's setting is, so the volume doesn't jump. An arrow in the top bar shows which side of the setting the control is on, so move it against the arrow. See [[Getting Around the Screen]].
 
 Decks 3 and 4 also appear in the Sampler's **SOURCE**, Browse's **RELATED** (D3/D4) and the FX routing.
 

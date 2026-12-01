@@ -1,6 +1,6 @@
 # Using Your Controller
 
-Your DJ controller is your hands-on instrument: jog wheels, faders, pads and knobs. The Deckshark screen shows you what's happening and gives you everything the controller doesn't have.
+Your DJ controller is your hands-on instrument: jog wheels, faders, pads and knobs. The BiteDJ screen shows you what's happening and gives you everything the controller doesn't have.
 
 ## Supported controllers
 

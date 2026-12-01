@@ -1,22 +1,20 @@
 # Quick Start
 
-This page takes you from an unboxed Deckshark to your first mix. Each step links to a page with more detail.
+This page takes you from unboxing to your first mix. Each step links to a page with more detail.
 
 ## What you need
 
-- Your Deckshark and its power adapter
+- Your BiteDJ unit and its power adapter
 - A supported DJ controller (see [[Using Your Controller]]) and its USB cable
 - Speakers or headphones connected to the controller
 - A USB stick with music on it (see [[Preparing a USB Drive]])
 
 ## 1. Connect everything
 
-1. Connect your controller to the Deckshark with its USB cable.
+1. Connect your controller to the unit with its USB cable.
 2. Connect your speakers (and headphones, if you use them) to the **controller**. The controller is also your sound card.
-3. Plug your music USB stick into one of the Deckshark's USB ports.
+3. Plug your music USB stick into one of the unit's USB ports.
 4. Connect the power adapter and turn the unit on.
-
-While the unit starts up, both USB lights glow **solid blue**. They turn off when BiteDJ is ready. See [[Meet Your Deckshark]].
 
 ## 2. First-time setup: pick your controller and sound output
 
@@ -49,7 +47,7 @@ See [[Browsing and Loading Music]].
 
 ## 5. When you're done
 
-1. Eject your USB stick: hold the eject button next to its port for two seconds until the light turns **green**, then remove it. You can also eject it in **Settings → System**. See [[Ejecting Drives and Powering Off]].
+1. Eject your USB stick in **Settings → System** before you remove it. See [[Ejecting Drives and Powering Off]].
 2. Shut down from **Settings → System → POWER → CONFIRM**.
 
 ## Next steps

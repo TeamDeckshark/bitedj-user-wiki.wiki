@@ -2,16 +2,15 @@
 
 ![BiteDJ's Play page](images/screen-layout.png)
 
-Welcome! This guide explains how to use **BiteDJ**, the software that runs on your Deckshark. It's written for DJs of every level. You don't need to know anything about computers, and every screen is shown with numbered pictures.
+Welcome! This guide explains how to use **BiteDJ**, the software that runs on your DJ unit. It's written for DJs of every level. You don't need to know anything about computers, and every screen is shown with numbered pictures.
 
-> **What is BiteDJ?** BiteDJ turns a DJ controller (such as a Pioneer DDJ-FLX4) into a complete, stand-alone DJ system: no laptop needed. You plug in your controller and a USB stick of music, and mix using the controller and the Deckshark's touchscreen.
+> **What is BiteDJ?** BiteDJ turns a DJ controller (such as a Pioneer DDJ-FLX4) into a complete, stand-alone DJ system: no laptop needed. You plug in your controller and a USB stick of music, and mix using the controller and the touchscreen.
 
 ## Start here
 
 | If you want to… | Read |
 | --- | --- |
 | Get playing in ten minutes | **[[Quick Start]]** |
-| Learn the parts of the unit and what the lights mean | [[Meet Your Deckshark]] |
 | Understand the screen and how to move around it | [[Getting Around the Screen]] |
 
 ## Mixing
@@ -59,4 +58,4 @@ Welcome! This guide explains how to use **BiteDJ**, the software that runs on yo
 - [Deckshark DJ website](https://www.decksharkdj.com): the Deckshark home page
 - [BiteDJ on GitHub](https://github.com/TeamDeckshark/bitedj): BiteDJ's source code, releases and issue tracker
 - [Deckshark blog](https://www.deckshark.us/blogs/news): news and release announcements
-- [Deckshark Discord](https://discord.com/invite/WJw6vdZKwQ): ask questions and meet other Deckshark DJs
+- [Deckshark Discord](https://discord.com/invite/WJw6vdZKwQ): ask questions and meet other BiteDJ users

@@ -11,14 +11,14 @@ New versions of BiteDJ, with new features and fixes, come as a firmware update f
 ## Installing an update
 
 1. Download `sharkware.img` and copy it to the **top level** of a USB stick (not inside a folder). Don't rename it.
-2. Shut the Deckshark down (**Settings → System → POWER → CONFIRM**).
-3. Plug the stick into the Deckshark and connect the power adapter.
+2. Shut the unit down (**Settings → System → POWER → CONFIRM**).
+3. Plug the stick into the unit and connect the power adapter.
 4. Turn the unit on. Instead of BiteDJ, you'll see:
 
    > **FIRMWARE UPGRADE IN PROGRESS**
    > **DO NOT TURN OFF THE DEVICE**
 
-   with a progress bar, and the old and new version numbers (for example `20261106.1 → 20261130.3`). Both USB lights slowly breathe blue.
+   with a progress bar, and the old and new version numbers (for example `20261106.1 → 20261130.3`).
 5. When it finishes, the screen shows **FIRMWARE UPGRADE COMPLETE — Restarting**, and the unit restarts into the new version.
 6. Remove the update stick. (If you forget, nothing happens: an update only installs if it's newer than the version you have.)
 

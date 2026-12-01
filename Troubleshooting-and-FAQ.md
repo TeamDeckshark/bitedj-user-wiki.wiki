@@ -54,7 +54,7 @@ Their files can't be found: the stick was removed, or the file was moved or dele
 **The beat grid is wrong.**
 Fix it on the GRID page. Pause on the first kick of a bar and tap **ALIGN**. For a rekordbox track, try switching between **RB** and **BITE**. See [[Effects, Key Shift and Beat Grid]].
 
-**The stick won't eject (the light blinks red twice).**
+**The stick won't eject.**
 Something is still using it: often a deck, sampler or recording. Stop or unload it, wait a moment, and try again.
 
 **Track names show empty boxes or odd characters.**

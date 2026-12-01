@@ -2,7 +2,6 @@
 
 **Getting started**
 - [[Quick Start]]
-- [[Meet Your Deckshark]]
 - [[Getting Around the Screen]]
 
 **Mixing**

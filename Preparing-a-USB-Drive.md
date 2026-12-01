@@ -43,7 +43,7 @@ As you play, BiteDJ saves useful information **onto the stick, next to your musi
 | Play history | Every set you play from this stick (see [[Browsing and Loading Music]]) |
 | Sampler pads | The samples you put on the Sampler page (see [[The Sampler]]) |
 
-This means **your stick carries your setup with it**. Plug it into a friend's Deckshark and your cues, grids, history and samples are all there.
+This means **your stick carries your setup with it**. Plug it into a friend's BiteDJ unit and your cues, grids, history and samples are all there.
 
 - BiteDJ **never changes** your music files or your rekordbox and Serato files. Your changes are stored separately and simply take priority.
 - **Don't delete the `.bitedj` folder** unless you want to lose these. To start over, use **Settings → General → CLEAR** instead (see [[Settings]]).

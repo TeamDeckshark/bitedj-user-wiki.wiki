@@ -4,16 +4,6 @@ BiteDJ saves your cues, ratings, history and samples **onto your USB sticks**. E
 
 ## Ejecting a stick
 
-### With the button on the unit
-
-1. **Hold** the eject button next to the stick for about **two seconds**. The light fades up to blue.
-2. Let go when it's fully blue. BiteDJ unloads every track from that stick.
-3. When the light turns **solid green**, pull the stick out.
-
-If you let go before the light is fully blue, nothing happens. See the full light guide in [[Meet Your Deckshark]].
-
-### On the screen
-
 1. Go to **Settings → System**.
 2. Tap **EJECT** on the stick's row. It turns into **CONFIRM**:
 
@@ -23,7 +13,7 @@ If you let go before the light is fully blue, nothing happens. See the full ligh
 
 ### What happens when you eject
 
-- Any deck or sampler playing from that stick is stopped and unloaded. **Check you're not ejecting the stick you're playing from!** The light blinks slowly while a track from it is playing.
+- Any deck or sampler playing from that stick is stopped and unloaded. **Check you're not ejecting the stick you're playing from!**
 - A recording to that stick is stopped and saved.
 - Its tracks disappear from the track list, and an open playlist from it closes.
 - If a stick has several partitions, they're all ejected together.

@@ -30,7 +30,7 @@ The REKORDBOX, SERATO and HISTORY entries only appear while a stick that has the
 ![The track list](images/browse-tracks.png)
 
 1. **Where you are.** The name of the open playlist or folder.
-2. **Search box.** Tap it to type with the on-screen keyboard. The list narrows as you type.
+2. **Search box.** Tap it to type with the on-screen keyboard. The list narrows as you type. See [Searching](#searching).
 3. **RELATED.** Shows quick searches for tracks similar to the one you selected. See below.
 4. **BACK.** Returns to the sidebar.
 5. **Column headings.** Tap a heading to sort by it. Drag a heading sideways to move that column. Choose which columns show, and how wide they are, in **Settings → Library**.
@@ -47,6 +47,52 @@ The REKORDBOX, SERATO and HISTORY entries only appear while a stick that has the
 | **Blue** | Already played (clear the marks with **Settings → General → CLEAR → PLAYED**) |
 | **Green** | In a key that mixes well with the reference deck |
 | **Red** | The file is missing, for example because the stick was removed or the file was deleted |
+
+## Searching
+
+Type one or more words in the search box. The list shows only tracks that contain **every** word somewhere in the artist, title, album, genre, comment or file name. Upper and lower case don't matter, and a word can be part of a longer word, so `mid` finds "Midnight Ferry".
+
+In rekordbox and Serato playlists, crates and **ALL TRACKS**, you can also use these search commands:
+
+| Type | To find |
+| --- | --- |
+| `night bus` | Tracks containing both "night" and "bus", anywhere |
+| `"night bus"` | The exact phrase "night bus" |
+| `-remix` | Tracks that **don't** contain "remix" |
+| `house OR techno` | Tracks matching either side. Write `OR` in capitals, or use `\|` instead. |
+| `artist:lumen` | Tracks whose artist contains "lumen" |
+| `artist:"lumen drift"` | A name with spaces: put it in quotes |
+| `artist:="Lumen Drift"` | Tracks whose artist is exactly "Lumen Drift" |
+| `-genre:house` | Tracks whose genre doesn't contain "house" |
+| `genre:""` | Tracks with no genre set |
+
+You can use `artist:`, `title:`, `album:`, `genre:` and `comment:` this way.
+
+### Tempo, key, year and length
+
+| Type | To find |
+| --- | --- |
+| `bpm:124` | Tracks at 124 BPM (124.00 to 124.99), and at half or double that tempo (62 and 248) |
+| `bpm:124.5` | Tracks at 124.5 BPM, give or take 0.05, and at half or double that tempo |
+| `bpm:=124` | Tracks at 124 BPM only, without half or double tempo |
+| `bpm:>125`, `bpm:<=100` | Faster than 125 BPM, or 100 BPM and slower. You can also use `>=` and `<`. |
+| `bpm:120-128` | Tracks from 120 to 128 BPM |
+| `~bpm:124` | Tracks within about 6% of 124 BPM (116 to 132), close enough to beatmatch with the tempo fader |
+| `key:8A` | Tracks in exactly that key |
+| `~key:8A` | Tracks in keys that **mix well** with 8A: 8A itself, its relative major 8B, and one step either way on the Camelot wheel (7A, 9A, 7B, 9B) |
+| `year:2019` | Tracks from 2019 |
+| `year:2015-2020`, `year:>2020` | A range of years, or newer than 2020 |
+| `duration:>6:00` | Tracks longer than six minutes (write `6:00`, `6m` or `360`) |
+
+Keys can be written in any common notation: Camelot (`8A`), Open Key (`1m`), or the musical name (`Am`, `F#m`, `Eb`).
+
+You can combine anything above. For example, `~key:8A bpm:120-128 -remix` finds tracks that mix well with 8A, between 120 and 128 BPM, that aren't remixes.
+
+The [Related tracks](#related-tracks) buttons write these commands for you, so tapping **KEY** and then looking at the search box is a good way to see them in action.
+
+> **Plain folders** (under **COMPUTER**) only support plain words and quoted phrases. Search commands like `bpm:` don't work there.
+>
+> **Missing information:** if a stick's library doesn't store something (for example, the year), a search command for it finds nothing.
 
 ## Loading a track
 

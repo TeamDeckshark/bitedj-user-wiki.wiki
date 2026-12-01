@@ -4,6 +4,18 @@ Each deck has a **pad drawer**: eight big buttons for hot cues, loops or beat ju
 
 The pads on screen are **the same pads as on your controller**. Anything you set on one shows up on the other.
 
+## Opening the pad drawer
+
+The buttons that open the drawer are in each deck's strip along the bottom of the **PLAY** page, just left of the track title. Deck 1's buttons are on the left half of the screen, deck 2's on the right.
+
+![Where the CUE, LOOP and JUMP buttons are on the Play page](images/pads-open.png)
+
+1. **CUE** opens the [hot cue](#hot-cues) pads.
+2. **LOOP** opens the [loop pads](#loop-pads).
+3. **JUMP** opens the [jump pads](#jump-pads).
+
+To close the drawer and bring the deck strips back, tap **✕** in its top-right corner.
+
 ## Hot cues
 
 A **hot cue** is a bookmark in a track. Tap it and the track jumps straight there.

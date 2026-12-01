@@ -134,6 +134,14 @@ Tap a button to search. Tap more buttons to narrow it further:
 
 With **MATCH** turned on in **Settings → Library**, tracks whose key fits the music you're playing are shown in **green** in every list. BiteDJ compares against the deck you can hear. If no deck is audible, it uses a playing deck, and otherwise the deck you loaded last. It includes any key shift you've applied.
 
+To turn it on or change it:
+
+![Where to find MATCH in the settings](images/harmonic-match-setting.png)
+
+1. Tap **SETTINGS**.
+2. Tap the **LIBRARY** tab.
+3. Tap the **MATCH** button until it shows the setting you want (see the table below). It's saved straight away.
+
 | MATCH setting | Green means |
 | --- | --- |
 | **OFF** | No highlighting |

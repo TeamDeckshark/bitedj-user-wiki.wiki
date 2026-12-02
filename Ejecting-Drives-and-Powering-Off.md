@@ -18,7 +18,7 @@ BiteDJ saves your cues, ratings, history and samples **onto your USB sticks**. E
 - Its tracks disappear from the track list, and an open playlist from it closes.
 - If a stick has several partitions, they're all ejected together.
 
-> **Pulled a stick out without ejecting?** It's usually fine, but anything BiteDJ was saving at that moment may be lost. If a track from it was playing, the deck goes silent.
+> **Pulled a stick out without ejecting?** It's usually fine, but anything BiteDJ was saving at that moment may be lost. A track that was already playing keeps going, because it's held in memory.
 
 ## Powering off
 

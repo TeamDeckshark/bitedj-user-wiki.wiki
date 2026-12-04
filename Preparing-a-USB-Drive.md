@@ -18,6 +18,7 @@ If you prepare your music in Pioneer **rekordbox**, export your playlists to the
 
 - your playlists, plus an **ALL TRACKS** list
 - rekordbox's **beat grids** and **keys** (see RB/BITE in [[Effects, Key Shift and Beat Grid]])
+- rekordbox's **waveforms**, so tracks rekordbox has analysed show their waveform straight away, without waiting for BiteDJ to analyse them
 - your **hot cues, memory cues, saved loops**, cue **colours** and **comments**
 - your star **ratings**
 
@@ -37,7 +38,7 @@ As you play, BiteDJ saves useful information **onto the stick, next to your musi
 
 | Saved | What it gives you |
 | --- | --- |
-| Track analysis | Waveforms, beat grids and keys. Tracks load instantly the next time, on any BiteDJ. |
+| Track analysis | BiteDJ's own waveforms, beat grids and keys. Tracks load instantly the next time, on any BiteDJ. (Waveforms from rekordbox are read from your export each time, not copied here.) |
 | Cue points | Hot cues and memory cues you set or delete in BiteDJ |
 | Ratings | Star ratings you change in BiteDJ |
 | Play history | Every set you play from this stick (see [[Browsing and Loading Music]]) |
@@ -54,4 +55,4 @@ This means **your stick carries your setup with it**. Plug it into a friend's Bi
 - **Always eject before unplugging**, so everything saved to the stick is complete. See [[Ejecting Drives and Powering Off]].
 - **Use good-quality sticks.** Very cheap or worn-out sticks can be slow to read, which can cause dropouts. BiteDJ retries automatically if a read fails, but a reliable stick is the best protection.
 - **Record your mix to a different stick** from the one you're playing from. See [[Recording a Mix]].
-- **The first load of a new track takes a moment** while it's analysed. To prepare, load your tracks once before the gig.
+- **The first load of a new track takes a moment** while it's analysed. To prepare, load your tracks once before the gig. Tracks analysed in rekordbox don't need this: their waveform and grid come from the export.

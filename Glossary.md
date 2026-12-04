@@ -4,7 +4,7 @@
 
 **Beat grid:** the beat lines BiteDJ places on a track's waveform. Quantize, loops and beat jumps all use it. See [[Effects, Key Shift and Beat Grid]].
 
-**BITE / RB:** whose analysis a rekordbox track uses: BiteDJ's own (**BITE**) or rekordbox's (**RB**).
+**BITE / RB:** whose analysis a rekordbox track uses: BiteDJ's own (**BITE**) or rekordbox's (**RB**). This covers the beat grid and the waveform.
 
 **Camelot:** a way of writing keys as a number and letter (8A, 11B) that makes harmonic mixing easy. Choose it with **Settings → General → KEY → CAMEL**.
 

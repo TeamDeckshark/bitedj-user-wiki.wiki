@@ -42,7 +42,9 @@ The GRID page shows one deck at a time. Tap **1** or **2** to choose the deck.
 ![GRID page showing a rekordbox grid](images/grid-rb.png)
 
 1. **Deck tabs.**
-2. **RB / BITE.** This track came from rekordbox, so it can use **rekordbox's grid (RB)** or **BiteDJ's own analysis (BITE)**. Tap to switch. The choice is saved per track, on the stick.
+2. **RB / BITE.** This track came from rekordbox, so it can use **rekordbox's grid (RB)** or **BiteDJ's own analysis (BITE)**. Tap to switch, even while the track is playing. The choice is saved per track, on the stick.
+   - **RB** also shows **rekordbox's waveform**, as soon as you switch (if your export has no waveform for the track, BiteDJ's is shown instead).
+   - **BITE** removes rekordbox's waveform straight away. If BiteDJ has analysed the track before, its own waveform, grid and key come back from the stick. If not, BiteDJ starts analysing the track, and the waveform fills in as the analysis runs.
 3. **BPM** of the grid.
 4. rekordbox grids can't be edited here. To adjust one, switch to **BITE** first.
 
@@ -62,5 +64,6 @@ Tracks without a rekordbox analysis always use **BITE**, and the button is dimme
 ### How BiteDJ analyses tracks
 
 - Tracks are analysed the first time they're loaded. You'll see a grid within a few seconds, even before the analysis finishes.
+- **Tracks analysed in rekordbox skip this.** On **RB**, BiteDJ uses rekordbox's grid and waveform from your export, so there's nothing to wait for. The waveform fills in from the start of the track as BiteDJ reads it from the stick.
 - BiteDJ finds the **drop** of a track and lines the bars up from it, assuming 4/4 time.
 - The analysis (waveform, grid and key) is saved **on the USB stick**, so the next time, and on any other BiteDJ unit, the track loads instantly. See [[Preparing a USB Drive]].
